@@ -15,7 +15,7 @@ For each project, I aim to include:
 ## Projects
 | Project | Status |
 |---|---|
-| [Drug Addiction in Bangladesh](drug-addiction-bangladesh/) | Analysis complete on the recovered original survey data (thesis chi-square values reproduced); ANOVA, OLS and factor analysis not yet reproduced |
+| [Drug Addiction in Bangladesh](drug-addiction-bangladesh/) | Analysis complete on the recovered original survey data (thesis chi-square values reproduced); ANOVA, OLS, logistic regression and factor analysis added on a documented numeric coding |
 | [Healthcare Data Analysis and Power BI Dashboard](healthcare-dashboard/) | Python analysis complete on a synthetic dataset; Power BI dashboard not yet built |
 
 ## Planned projects

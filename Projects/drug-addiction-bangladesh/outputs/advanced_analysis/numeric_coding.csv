@@ -1,0 +1,22 @@
+column,short_name,coding
+Age,age_band,10 to 14 years = 1; 15 to 22 years = 2; between 22 to 35 years = 3; between 35 to 48 = 4; above 48 = 5
+Education,education,Primary Education = 1; S.S.C /O levels = 2; H.S.C / A levels = 3; Undergraduate = 4; Graduate/Degree = 5; Postgraduate (MSc/PhD) = 6
+Family relationship,family_relationship,Communication gap = 0; Average = 1; Satisfactory = 2
+Financials of family,family_finances,Poor / weak = 1; Medium = 2; Solvent = 3; Rich / Strong = 4
+Smoking,smoking,"No, I don't = 0; Yes, occasionally = 1; Yes, every day. = 2"
+friends’ houses at night,friends_houses_night,"No, I don't = 0; Sometimes = 1; Yes, often I do. = 2"
+If chance given to taste drugs,would_try,"no, i'll not = 0; i don't know/ confused = 1; I'll try = 2"
+Frequency of drug usage,use_frequency,Never/ Not applicable = 0; Occasionally = 1; Once/twice a week = 2; Regularly = 3
+no. of friends,many_friends,Few (1-4) = 0; Many (more than 5) = 1
+Gender,male,Female = 0; Male = 1
+Conflict with law,conflict_law,No = 0; Yes = 1
+Failure in life,failure_in_life,No = 0; Yes = 1
+Suicidal thoughts,suicidal_thoughts,No = 0; Yes = 1
+Addicted person in family,addicted_in_family,No = 0; Yes = 1
+Living with drug user,lives_with_user,No = 0; Yes = 1
+Friends influence,friends_influence,"No, they don't = 0; Yes, often they do = 1"
+Satisfied with workplace,satisfied_workplace,No = 0; Yes = 1
+Case in court,case_in_court,No = 0; Yes = 1
+Withdrawal symptoms,withdrawal,No = 0; Yes = 1
+Ever taken drug,ever_taken_drug,No = 0; Yes = 1
+Easy to control use of drug,control_possible,"No, It's not possible = 0; Yes, It's possible = 1"

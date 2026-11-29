@@ -25,11 +25,15 @@ jobs:
           pip install -r requirements.txt
       - name: Run analysis
         run: python src/statistical_analysis.py
+      - name: Run advanced analysis (ANOVA, OLS, factor analysis)
+        run: python src/advanced_analysis.py
       - name: Upload generated outputs
         uses: actions/upload-artifact@v4
         with:
           name: drug-addiction-statistical-analysis
-          path: Projects/drug-addiction-bangladesh/outputs/statistical_analysis/
+          path: |
+            Projects/drug-addiction-bangladesh/outputs/statistical_analysis/
+            Projects/drug-addiction-bangladesh/outputs/advanced_analysis/
 
   run-healthcare-analysis:
     runs-on: ubuntu-latest

@@ -1,0 +1,7 @@
+variable,historical_chi2,reproduced_chi2,difference,matches_to_3dp,cramers_v
+Smoking,456.52,456.52,-0.0,True,0.566
+Family relationship,247.952,247.952,0.0,True,0.417
+Withdrawal symptoms,92.594,92.594,-0.0,True,0.255
+Education,59.4,59.4,0.0,True,0.204
+Living with drug user,32.001,32.001,0.0,True,0.15
+Gender,22.719,22.719,0.0,True,0.128

@@ -1,0 +1,101 @@
+variable,value,n,percent
+Age,15 to 22 years,803,56.31
+Age,between 22 to 35 years,480,33.66
+Age,between 35 to 48,82,5.75
+Age,10 to 14 years,60,4.21
+Age,above 48,1,0.07
+Gender,Male,1080,75.74
+Gender,Female,346,24.26
+Education,Undergraduate,786,55.12
+Education,H.S.C / A levels,276,19.35
+Education,Graduate/Degree,152,10.66
+Education,S.S.C /O levels,95,6.66
+Education,Postgraduate (MSc/PhD),63,4.42
+Education,Primary Education,54,3.79
+Enjoyable with-,One drug,615,43.13
+Enjoyable with-,I have no idea,461,32.33
+Enjoyable with-,Multiple drugs,350,24.54
+Live with,With Family/Relatives,937,65.71
+Live with,Hostel/Hall,375,26.3
+Live with,Alone,114,7.99
+Conflict with law,No,1099,77.07
+Conflict with law,Yes,327,22.93
+Motive about drug,"Disease, Should avoid",741,51.96
+Motive about drug,Disease,302,21.18
+Motive about drug,Social trend,175,12.27
+Motive about drug,Should avoid,168,11.78
+Motive about drug,"Social trend, Should avoid",21,1.47
+Motive about drug,"Disease, Social trend",11,0.77
+Motive about drug,"Disease, Social trend, Should avoid",8,0.56
+Spend most time,Friends,510,35.76
+Spend most time,Family/ Relatives,366,25.67
+Spend most time,Alone,234,16.41
+Spend most time,Job/Work place,125,8.77
+Spend most time,Hostel,97,6.8
+Spend most time,School,50,3.51
+Spend most time,Business,44,3.09
+Failure in life,No,926,64.94
+Failure in life,Yes,500,35.06
+Mental/emotional problem,Tension/Anxiety,490,34.36
+Mental/emotional problem,Depression/ inferiority/Guilt,451,31.63
+Mental/emotional problem,Not reported,234,16.41
+Mental/emotional problem,Anger,154,10.8
+Mental/emotional problem,"Depression/ inferiority/Guilt, Tension/Anxiety, Anger",21,1.47
+Mental/emotional problem,"Tension/Anxiety, Anger",19,1.33
+Mental/emotional problem,"Depression/ inferiority/Guilt, Tension/Anxiety",16,1.12
+Mental/emotional problem,"Depression/ inferiority/Guilt, Anger",16,1.12
+Mental/emotional problem,"Depression/ inferiority/Guilt, Tension/Anxiety, Anger, Others",5,0.35
+Mental/emotional problem,"Depression/ inferiority/Guilt, Tension/Anxiety, Others",4,0.28
+Mental/emotional problem,"Tension/Anxiety, Others",4,0.28
+Mental/emotional problem,"Anger, Others",4,0.28
+Mental/emotional problem,"Depression/ inferiority/Guilt, Anger, Others",2,0.14
+Mental/emotional problem,Others,2,0.14
+Mental/emotional problem,"Depression/ inferiority/Guilt, Others",2,0.14
+Mental/emotional problem,"Depression/ inferiority/Guilt, Tension/Anxiety, Anger, Others, None",1,0.07
+Mental/emotional problem,"Tension/Anxiety, Anger, Others",1,0.07
+Suicidal thoughts,No,984,69.0
+Suicidal thoughts,Yes,442,31.0
+Family relationship,Average,787,55.19
+Family relationship,Satisfactory,465,32.61
+Family relationship,Communication gap,174,12.2
+Financials of family,Medium,1004,70.41
+Financials of family,Rich / Strong,308,21.6
+Financials of family,Poor / weak,68,4.77
+Financials of family,Solvent,46,3.23
+Addicted person in family,No,1001,70.2
+Addicted person in family,Yes,401,28.12
+Addicted person in family,Not sure,22,1.54
+Addicted person in family,Not reported,2,0.14
+no. of friends,Few (1-4),870,61.01
+no. of friends,Many (more than 5),433,30.36
+no. of friends,Not reported,123,8.63
+Withdrawal symptoms,No,980,68.72
+Withdrawal symptoms,Yes,230,16.13
+Withdrawal symptoms,I have no idea,216,15.15
+friends’ houses at night,"No, I don't",788,55.26
+friends’ houses at night,Sometimes,321,22.51
+friends’ houses at night,"Yes, often I do.",317,22.23
+Satisfied with workplace,No,902,63.25
+Satisfied with workplace,Yes,524,36.75
+Case in court,No,1124,78.82
+Case in court,Yes,302,21.18
+Living with drug user,No,946,66.34
+Living with drug user,Yes,470,32.96
+Living with drug user,Not sure,10,0.7
+Smoking,"Yes, every day.",652,45.72
+Smoking,"Yes, occasionally",408,28.61
+Smoking,"No, I don't",366,25.67
+Ever taken drug,Yes,1071,75.11
+Ever taken drug,No,355,24.89
+Friends influence,"No, they don't",978,68.58
+Friends influence,"Yes, often they do",448,31.42
+If chance given to taste drugs,"no, i'll not",691,48.46
+If chance given to taste drugs,I'll try,368,25.81
+If chance given to taste drugs,i don't know/ confused,367,25.74
+Easy to control use of drug,"No, It's not possible",981,68.79
+Easy to control use of drug,"Yes, It's possible",445,31.21
+Frequency of drug usage,Regularly,605,42.43
+Frequency of drug usage,Never/ Not applicable,351,24.61
+Frequency of drug usage,Occasionally,252,17.67
+Frequency of drug usage,Once/twice a week,217,15.22
+Frequency of drug usage,,1,0.07

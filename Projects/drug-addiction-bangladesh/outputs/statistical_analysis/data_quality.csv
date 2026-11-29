@@ -1,0 +1,27 @@
+column,missing_n,missing_pct,unique_values
+Age,0,0.0,5
+Gender,0,0.0,2
+Education,0,0.0,6
+Enjoyable with-,0,0.0,3
+Live with,0,0.0,3
+Conflict with law,0,0.0,2
+Motive about drug,0,0.0,7
+Spend most time,0,0.0,7
+Failure in life,0,0.0,2
+Mental/emotional problem,234,16.41,16
+Suicidal thoughts,0,0.0,2
+Family relationship,0,0.0,4
+Financials of family,0,0.0,4
+Addicted person in family,2,0.14,3
+no. of friends,123,8.63,2
+Withdrawal symptoms,0,0.0,3
+friends’ houses at night,0,0.0,3
+Satisfied with workplace,0,0.0,2
+Case in court,0,0.0,2
+Living with drug user,0,0.0,3
+Smoking,0,0.0,3
+Ever taken drug,1,0.07,2
+Friends influence,0,0.0,2
+If chance given to taste drugs,0,0.0,3
+Easy to control use of drug,0,0.0,2
+Frequency of drug usage,1,0.07,4

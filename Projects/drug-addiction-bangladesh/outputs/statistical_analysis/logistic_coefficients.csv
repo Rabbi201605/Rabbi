@@ -1,0 +1,65 @@
+feature,standardized_log_odds,odds_ratio_per_sd
+Conflict with law_Yes,1.4407711233534568,4.223951749310259
+"Smoking_Yes, every day.",1.4265039438796865,4.16411573218895
+Case in court_Yes,-1.2464326846528722,0.2875286749813225
+"Smoking_Yes, occasionally",1.0000740305481302,2.7184830718017636
+Family relationship_Satisfactory,-0.8913944774086718,0.41008350167072566
+Education_H.S.C / A levels,0.50756103383766,1.6612345550855756
+Live with_With Family/Relatives,0.37422419984262567,1.4538630697914021
+Motive about drug_Should avoid,-0.36910827023376513,0.6913505537119393
+Education_Undergraduate,0.3518185820064909,1.42165058732511
+"Mental/emotional problem_Depression/ inferiority/Guilt, Tension/Anxiety",-0.3330073160654012,0.7167649502372633
+"Motive about drug_Disease, Social trend",-0.3129916393997357,0.7312560262826514
+Financials of family_Rich / Strong,0.31005408230573994,1.3634988533000278
+Age_between 22 to 35 years,0.2927861002303833,1.3401561006901517
+Spend most time_Business,-0.29237828945990413,0.7464860947328507
+Age_15 to 22 years,0.27505847878549566,1.3166076662337145
+"friends’ houses at night_Yes, often I do.",0.2712630851013663,1.311620092702525
+"Motive about drug_Disease, Should avoid",-0.2644420235564838,0.7676341522755562
+Age_between 35 to 48,0.26396186525092363,1.3020785409156668
+Mental/emotional problem_Others,0.26216568284912944,1.2997418695269618
+If chance given to taste drugs_i don't know/ confused,-0.2575719871808713,0.7729259835481466
+Failure in life_Yes,0.24198786488175153,1.2737787352668306
+"Mental/emotional problem_Tension/Anxiety, Anger",-0.24134639939343022,0.7855694584677552
+"Motive about drug_Disease, Social trend, Should avoid",-0.2310831276007889,0.7936734871201523
+Addicted person in family_Not reported,-0.21921440584266766,0.8031494997466886
+Age_above 48,-0.20251856766183612,0.8166713187804546
+"Mental/emotional problem_Tension/Anxiety, Others",-0.19971153417586351,0.8189669629870194
+Education_S.S.C /O levels,0.19799016363649916,1.218950403723413
+"Mental/emotional problem_Depression/ inferiority/Guilt, Tension/Anxiety, Anger",-0.18628624328658655,0.8300359687504183
+"Mental/emotional problem_Tension/Anxiety, Anger, Others",0.18519208185389285,1.2034495787543704
+Spend most time_Job/Work place,0.1832146663515075,1.201072210198381
+Spend most time_Family/ Relatives,-0.1764567005477409,0.8382350734889628
+"Mental/emotional problem_Anger, Others",0.16844486875410436,1.183462979257767
+"Mental/emotional problem_Depression/ inferiority/Guilt, Anger, Others",0.15976170478447022,1.1732312622819128
+Mental/emotional problem_Tension/Anxiety,-0.15806988361469246,0.8537901139442463
+Spend most time_School,0.15620259186202104,1.1690630217546891
+Education_Postgraduate (MSc/PhD),-0.1559646897606697,0.8555894009041591
+Satisfied with workplace_Yes,-0.1488942779630981,0.8616602065558301
+no. of friends_Many (more than 5),-0.14844017487986758,0.862051577967081
+"Mental/emotional problem_Depression/ inferiority/Guilt, Anger",-0.13617990997938959,0.8726856135137617
+Addicted person in family_Yes,-0.1338506166477762,0.8747207235578994
+Education_Primary Education,0.12461313276191777,1.1327101598405627
+Living with drug user_Yes,0.11539171143761873,1.1223129743091593
+"Mental/emotional problem_Depression/ inferiority/Guilt, Tension/Anxiety, Others",-0.09496001135419872,0.9094092997875042
+Live with_Hostel/Hall,0.08650631889316952,1.0903582575533572
+friends’ houses at night_Sometimes,0.08206845766254169,1.0855301201406085
+no. of friends_Not reported,0.07269381405123394,1.0754012137592759
+Addicted person in family_Not sure,-0.06884243699194238,0.9334737494234554
+"Mental/emotional problem_Depression/ inferiority/Guilt, Tension/Anxiety, Anger, Others",-0.06636785097545618,0.9357865709682343
+"Mental/emotional problem_Depression/ inferiority/Guilt, Others",0.0602420396972071,1.0620935842469779
+Gender_Male,0.051629543234690926,1.0529855846159166
+"Mental/emotional problem_Depression/ inferiority/Guilt, Tension/Anxiety, Anger, Others, None",0.047768652147194515,1.0489279600207357
+Financials of family_Poor / weak,0.03651492073684579,1.037189779538056
+Suicidal thoughts_Yes,-0.03574800159431346,0.9648834119305858
+"Motive about drug_Social trend, Should avoid",-0.03528134339254753,0.9653337877661267
+Mental/emotional problem_Not reported,-0.03427227557991593,0.9663083666452016
+Motive about drug_Social trend,0.03030865348580862,1.0307726364265821
+Living with drug user_Not sure,-0.028871078915054988,0.9715417086042689
+Spend most time_Friends,-0.027350867071454316,0.9730197810231821
+Mental/emotional problem_Depression/ inferiority/Guilt,0.025217660074625364,1.0255383149794564
+Family relationship_Communication gap,-0.019396804605210725,0.9807901029883702
+"Friends influence_Yes, often they do",0.019267771098510782,1.0194545925486576
+Spend most time_Hostel,0.012625237901046362,1.0127052726817911
+"If chance given to taste drugs_no, i'll not",-0.010470183187294497,0.9895844383818678
+Financials of family_Solvent,0.0005945870847456865,1.000594763886686

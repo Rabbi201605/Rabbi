@@ -1,15 +1,15 @@
-name: Synthetic project analysis
+name: Project analysis
 
 on:
   push:
     paths:
       - "Projects/**"
       - "Datasets/**"
-      - ".github/workflows/synthetic-analysis.yml"
+      - ".github/workflows/project-analysis.yml"
   workflow_dispatch:
 
 jobs:
-  run-synthetic-analysis:
+  run-drug-addiction-analysis:
     runs-on: ubuntu-latest
     defaults:
       run:
@@ -28,7 +28,7 @@ jobs:
       - name: Upload generated outputs
         uses: actions/upload-artifact@v4
         with:
-          name: synthetic-statistical-analysis
+          name: drug-addiction-statistical-analysis
           path: Projects/drug-addiction-bangladesh/outputs/statistical_analysis/
 
   run-healthcare-analysis:

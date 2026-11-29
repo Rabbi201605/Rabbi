@@ -4,13 +4,13 @@ For each predictor column the script reports the chi-square statistic, degrees
 of freedom, p-value, Cramer's V, and a warning when expected cell counts are
 too small for the chi-square approximation to be reliable.
 
-The script does not assume what any coded value means. Read the original
-codebook before interpreting the results.
+The script does not assume what any value means. See docs/codebook.md for
+the categories of the original dataset before interpreting the results.
 
 Example:
     python src/association_tests.py \
-        --input data/raw/drug_addiction_bangladesh.csv \
-        --outcome <outcome_column> \
+        --input data/original/Drug_Addiction_in_Bangladesh.csv \
+        --outcome "Ever taken drug" \
         --output outputs
 """
 from __future__ import annotations
